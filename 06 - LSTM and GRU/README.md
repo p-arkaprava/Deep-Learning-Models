@@ -7,3 +7,5 @@ Gated cells that fight vanishing gradients.
 - [ ] 01 - LSTM Cell
 - [ ] 02 - GRU Cell
 - [ ] 03 - Comparing RNN, GRU and LSTM
+
+comming soon. stay tuned !!!
