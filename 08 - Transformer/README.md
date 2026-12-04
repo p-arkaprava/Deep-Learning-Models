@@ -14,3 +14,6 @@ Self-attention, multi-head attention, and the full encoder-decoder
 - [ ] 08 - Full Encoder-Decoder Transformer
 - [ ] 09 - KV Caching and Autoregressive Inference
 - [ ] 10 - Parameter Counting
+
+
+coming soon , stay tuned !!!
