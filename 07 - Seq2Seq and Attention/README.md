@@ -9,3 +9,5 @@ Encoder-decoder models and the attention fix for the bottleneck
 - [ ] 03 - Luong Attention
 - [ ] 04 - Decoding Strategies
 - [ ] 05 - Attention Visualisation
+
+coming soon , stay tuned !! 
